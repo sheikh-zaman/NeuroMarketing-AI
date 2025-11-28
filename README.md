@@ -6,7 +6,7 @@ A modern, data-driven single-page landing page that showcases AI-powered marketi
 
 NeuroMarketing AI is a single-page landing page designed to showcase marketing optimization tools powered by neuroscience insights and eye-tracking technology. The page features interactive heatmap visualizations, real-time conversion insights, and a modern, responsive design that demonstrates best practices in conversion-focused web design.
 
-The landing page is built as a demonstration of how neuroscience principles can be applied to web design and marketing optimization, featuring animated statistics, interactive elements, and data visualization tools.
+The landing page is built as a demonstration of how neuroscience principles can be applied to web design and marketing optimization, featuring animated statistics, interactive elements, and data visualization tools. 
 
 ## ✨ Features
 
