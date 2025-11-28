@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Eye shape -->
+  <ellipse cx="50" cy="50" rx="40" ry="25" fill="#1A237E" stroke="#FF9800" stroke-width="2"/>
+  
+  <!-- Pupil -->
+  <circle cx="50" cy="50" r="12" fill="#FF9800"/>
+  
+  <!-- Eye-tracking lines/rays -->
+  <line x1="50" y1="50" x2="30" y2="30" stroke="#4CAF50" stroke-width="2" opacity="0.7"/>
+  <line x1="50" y1="50" x2="70" y2="30" stroke="#4CAF50" stroke-width="2" opacity="0.7"/>
+  <line x1="50" y1="50" x2="30" y2="70" stroke="#4CAF50" stroke-width="2" opacity="0.7"/>
+  <line x1="50" y1="50" x2="70" y2="70" stroke="#4CAF50" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Data points -->
+  <circle cx="30" cy="30" r="3" fill="#F44336"/>
+  <circle cx="70" cy="30" r="3" fill="#F44336"/>
+  <circle cx="30" cy="70" r="3" fill="#F44336"/>
+  <circle cx="70" cy="70" r="3" fill="#F44336"/>
+</svg>
+
